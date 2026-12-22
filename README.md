@@ -17,6 +17,7 @@ Production: [unflakeops.com](https://unflakeops.com), deployed on Vercel from `m
 The public website is served from the static pages under `public/`. `next.config.mjs` maps the clean public URLs to those files:
 
 - `/` → `public/index.html`
+- `/charity-report-automation` → `public/charity-report-automation/index.html`
 - `/insights` → `public/insights/index.html`
 - `/insights/before-automating-charity-report` → `public/insights/before-automating-charity-report/index.html`
 - `/privacy` → `public/privacy/index.html`

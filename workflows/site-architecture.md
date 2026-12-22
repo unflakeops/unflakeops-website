@@ -3,6 +3,7 @@
 The public website is intentionally served from the static files under `public/`.
 
 - `/` → `public/index.html`
+- `/charity-report-automation` → `public/charity-report-automation/index.html`
 - `/insights` → `public/insights/index.html`
 - `/insights/before-automating-charity-report` → `public/insights/before-automating-charity-report/index.html`
 - `/privacy` → `public/privacy/index.html`
