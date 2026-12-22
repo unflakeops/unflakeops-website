@@ -23,6 +23,8 @@ The public website is served from the static pages under `public/`. `next.config
 - `/privacy` → `public/privacy/index.html`
 - `/terms` → `public/terms/index.html`
 
+`public/google0a6b2e6678134876.html` proves site ownership to Google Search Console, and `public/9e7fe40ae6b6caa3cc706c0be7c346ee.txt` is the public IndexNow key used to tell Bing about changed pages. Keep both files.
+
 The Next.js application supplies `/api/contact`, redirects, robots, sitemap, icons and social-preview images. See [`workflows/site-architecture.md`](workflows/site-architecture.md) before changing page structure or copy.
 
 ## Local development
