@@ -18,6 +18,7 @@ const nextConfig = {
     return {
       beforeFiles: [
         { source: "/", destination: "/index.html" },
+        { source: "/charity-report-automation", destination: "/charity-report-automation/index.html" },
         { source: "/privacy", destination: "/privacy/index.html" },
         { source: "/terms", destination: "/terms/index.html" },
         { source: "/insights", destination: "/insights/index.html" },
